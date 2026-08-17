@@ -1,0 +1,6 @@
+pipecat-ai[deepgram,google,elevenlabs,silero,websocket]==0.0.55
+uvicorn[standard]
+asyncpg==0.29.0
+python-dotenv==1.0.1
+google-api-python-client==2.140.0
+google-auth==2.34.0
